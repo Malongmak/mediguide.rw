@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediGuide Rwanda | Healthcare Navigation Website</title>
+    <meta name="description" content="MediGuide Rwanda helps patients find the right clinic, understand care pathways, and move with more confidence.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+    <div class="shell">
+
+        <!-- ═══ HEADER ═══ -->
+        <header class="site-header" data-header>
+            <div class="container">
+                <nav class="nav" aria-label="Primary navigation">
+                    <a class="brand" href="index.html">
+                        <span class="brand-mark">M+</span>
+                        <span class="brand-copy">
+                            <strong>MediGuide Rwanda</strong>
+                            <span>Healthcare, translated into clarity</span>
+                        </span>
+                    </a>
+
+                    <div class="nav-links">
+                        <a href="index.html" class="is-active">Home</a>
+                        <a href="about.html">About</a>
+                        <a href="services.html">Services</a>
+                        <a href="facilities.html">Facilities</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+
+                    <div class="nav-actions">
+                        <a class="button-ghost" href="#facilities">Browse facilities</a>
+                        <button class="menu-button" type="button" data-menu-button aria-expanded="false" aria-controls="mobile-menu">&#9776;</button>
+                    </div>
+                </nav>
+
+                <div class="mobile-panel" id="mobile-menu" data-menu-panel data-open="false">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="facilities.html">Facilities</a>
+                    <a href="contact.html">Contact</a>
+                    <a class="button-secondary" href="contact.html">Talk to MediGuide</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- ═══ MAIN ═══ -->
+        <main id="top">
+
+            <!-- ── Hero ── -->
+            <section class="hero">
+                <div class="container hero-grid">
+                    <div class="hero-copy" data-reveal>
+                        <span class="eyebrow">Patient navigation for Rwanda's modern care landscape</span>
+                        <h1>Find the right care path without the usual confusion.</h1>
+                        <p>
+                            MediGuide Rwanda now runs as a Laravel frontend with a real facilities and services catalogue. Visitors can discover
+                            grounded care options, compare pathways, and understand the next best action through a calm, public website experience.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a class="button" href="services.html">Explore services</a>
+                            <a class="button-secondary" href="facilities.html">Explore facilities</a>
+                        </div>
+
+                        <div class="hero-points">
+                            <span>6 mapped facilities</span>
+                            <span>6 care tracks</span>
+                            <span>Laravel-rendered experience</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-panel" data-reveal>
+                        <div class="panel-top">
+                            <div>
+                                <strong>Today's patient briefing</strong>
+                                <span>Structured guidance for referrals, diagnostics, maternal care, and follow-up planning.</span>
+                            </div>
+                            <span class="availability">Dynamic dataset</span>
+                        </div>
+
+                        <div class="panel-search">
+                            <div>King Faisal Hospital Rwanda &bull; Maternity navigation &bull; Chronic care continuity</div>
+                            <a class="button" href="services.html">View</a>
+                        </div>
+
+                        <div class="panel-grid">
+                            <article class="panel-card">
+                                <strong>Maternity navigation</strong>
+                                <p>Trimester planning, maternity package comparison, and escalation guidance for labour readiness.</p>
+                            </article>
+                            <article class="panel-card">
+                                <strong>Diagnostic imaging</strong>
+                                <p>Help patients find facilities for ultrasound, X-ray, CT, MRI, and lab support with clear preparation steps.</p>
+                            </article>
+                        </div>
+
+                        <div class="insight-strip">
+                            <article class="insight-row">
+                                <strong>6</strong>
+                                <p>Service tracks prepared as reusable components.</p>
+                            </article>
+                            <article class="insight-row">
+                                <strong>6</strong>
+                                <p>Facilities rendered from Laravel config data.</p>
+                            </article>
+                            <article class="insight-row">
+                                <strong>Public</strong>
+                                <p>Website-first experience with no login barrier.</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ── Stats ── -->
+            <section class="section">
+                <div class="container">
+                    <div class="stats-grid">
+                        <article class="stat-card" data-reveal>
+                            <strong>18</strong>
+                            <span class="stat-title">mapped facilities</span>
+                            <p>A grounded starting network across referral, specialty, and district care touchpoints.</p>
+                        </article>
+                        <article class="stat-card" data-reveal>
+                            <strong>12</strong>
+                            <span class="stat-title">care pathways</span>
+                            <p>Service tracks designed around urgent, chronic, maternal, pediatric, and screening decisions.</p>
+                        </article>
+                        <article class="stat-card" data-reveal>
+                            <strong>1 view</strong>
+                            <span class="stat-title">care context</span>
+                            <p>Facilities, services, and readiness details surfaced in a single frontend flow.</p>
+                        </article>
+                        <article class="stat-card" data-reveal>
+                            <strong>24h</strong>
+                            <span class="stat-title">response logic</span>
+                            <p>Urgency-aware guidance keeps high-need patients moving without delay.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ── Services ── -->
+            <section class="section" id="services">
+                <div class="container">
+                    <div class="section-heading">
+                        <div class="section-copy" data-reveal>
+                            <span class="label">Service tracks</span>
+                            <h2>A real services dataset, rendered dynamically through Laravel.</h2>
+                            <p>Each service card is fed from the Laravel catalog and rendered with reusable Blade components so the frontend can scale without repeating markup.</p>
+                        </div>
+                        <a class="button-secondary" href="services.html">View all services</a>
+                    </div>
+
+                    <div class="services-grid services-grid-wide">
+                        <article class="service-card" data-reveal>
+                            <div class="service-icon">01</div>
+                            <strong>Maternity navigation</strong>
+                            <p>Trimester planning, maternity package comparison, and escalation guidance for labour readiness.</p>
+                            <span class="service-availability">Available in Kigali, Musanze, Huye</span>
+                            <div class="tag-list">
+                                <span class="tag">ANC reminders</span>
+                                <span class="tag">delivery readiness</span>
+                                <span class="tag">specialist referral</span>
+                            </div>
+                        </article>
+                        <article class="service-card" data-reveal>
+                            <div class="service-icon">02</div>
+                            <strong>Diagnostic imaging</strong>
+                            <p>Help patients find facilities for ultrasound, X-ray, CT, MRI, and lab support with clear preparation steps.</p>
+                            <span class="service-availability">Referral and direct booking support</span>
+                            <div class="tag-list">
+                                <span class="tag">preparation notes</span>
+                                <span class="tag">wait-time guidance</span>
+                                <span class="tag">result follow-up</span>
+                            </div>
+                        </article>
+                        <article class="service-card" data-reveal>
+                            <div class="service-icon">03</div>
+                            <strong>Chronic care continuity</strong>
+                            <p>Follow-up management for diabetes, hypertension, asthma, renal disease, and long-term medication access.</p>
+                            <span class="service-availability">Monthly care plan support</span>
+                            <div class="tag-list">
+                                <span class="tag">medication continuity</span>
+                                <span class="tag">review cadence</span>
+                                <span class="tag">insurance alignment</span>
+                            </div>
+                        </article>
+                        <article class="service-card" data-reveal>
+                            <div class="service-icon">04</div>
+                            <strong>Pediatric care access</strong>
+                            <p>Parents can quickly compare child-friendly facilities, vaccination support, and specialist pediatric referrals.</p>
+                            <span class="service-availability">General and specialist pediatrics</span>
+                            <div class="tag-list">
+                                <span class="tag">vaccination pathway</span>
+                                <span class="tag">fever triage</span>
+                                <span class="tag">child specialist routing</span>
+                            </div>
+                        </article>
+                        <article class="service-card" data-reveal>
+                            <div class="service-icon">05</div>
+                            <strong>Mental health support</strong>
+                            <p>Structured discovery for counseling, psychiatric review, crisis escalation, and continuity planning.</p>
+                            <span class="service-availability">Private and hospital-linked services</span>
+                            <div class="tag-list">
+                                <span class="tag">crisis signals</span>
+                                <span class="tag">follow-up planning</span>
+                                <span class="tag">family support</span>
+                            </div>
+                        </article>
+                        <article class="service-card" data-reveal>
+                            <div class="service-icon">06</div>
+                            <strong>Specialist referral desk</strong>
+                            <p>Translate vague requests into the right specialty and the right facility with documents ready before the visit.</p>
+                            <span class="service-availability">Cross-specialty guidance</span>
+                            <div class="tag-list">
+                                <span class="tag">document checklist</span>
+                                <span class="tag">specialty matching</span>
+                                <span class="tag">care handoff</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ── Facilities ── -->
+            <section class="section" id="facilities">
+                <div class="container">
+                    <div class="section-heading">
+                        <div class="section-copy" data-reveal>
+                            <span class="label">Facility network</span>
+                            <h2>Facilities are now part of the product, not placeholder copy.</h2>
+                            <p>This seed dataset includes real Rwanda healthcare institutions so the landing page can demonstrate what a patient browsing experience actually looks like.</p>
+                        </div>
+                        <a class="button-secondary" href="facilities.html">View all facilities</a>
+                    </div>
+
+                    <div class="facilities-grid">
+                        <article class="facility-card" data-reveal>
+                            <div class="facility-head">
+                                <div>
+                                    <span class="facility-type">Referral hospital</span>
+                                    <strong>CHUK</strong>
+                                </div>
+                                <span class="availability">Kigali</span>
+                            </div>
+                            <p>Central referral option for emergency medicine, internal medicine, surgery, pediatrics, and complex imaging.</p>
+                            <dl class="facility-meta">
+                                <div><dt>Wait window</dt><dd>Same day triage for urgent referrals</dd></div>
+                                <div><dt>Insurance</dt><dd>RAMA, RSSB, private insurers</dd></div>
+                            </dl>
+                            <div class="tag-list">
+                                <span class="tag">Emergency care</span>
+                                <span class="tag">Internal medicine</span>
+                                <span class="tag">Surgery</span>
+                                <span class="tag">Advanced imaging</span>
+                            </div>
+                        </article>
+
+                        <article class="facility-card" data-reveal>
+                            <div class="facility-head">
+                                <div>
+                                    <span class="facility-type">Specialist hospital</span>
+                                    <strong>King Faisal Hospital Rwanda</strong>
+                                </div>
+                                <span class="availability">Kigali</span>
+                            </div>
+                            <p>High-complexity specialty access for cardiology, oncology, maternity, diagnostics, and surgical consultation.</p>
+                            <dl class="facility-meta">
+                                <div><dt>Wait window</dt><dd>Fast-track specialty booking available</dd></div>
+                                <div><dt>Insurance</dt><dd>Private insurers, employer cover, self-pay</dd></div>
+                            </dl>
+                            <div class="tag-list">
+                                <span class="tag">Cardiology</span>
+                                <span class="tag">Oncology</span>
+                                <span class="tag">Maternity</span>
+                                <span class="tag">Diagnostics</span>
+                            </div>
+                        </article>
+
+                        <article class="facility-card" data-reveal>
+                            <div class="facility-head">
+                                <div>
+                                    <span class="facility-type">General and specialist hospital</span>
+                                    <strong>Rwanda Military Hospital</strong>
+                                </div>
+                                <span class="availability">Kigali</span>
+                            </div>
+                            <p>General and specialty services with strong continuity for imaging, chronic care reviews, and outpatient consultations.</p>
+                            <dl class="facility-meta">
+                                <div><dt>Wait window</dt><dd>Appointment slots updated weekly</dd></div>
+                                <div><dt>Insurance</dt><dd>RAMA, military cover, private insurers</dd></div>
+                            </dl>
+                            <div class="tag-list">
+                                <span class="tag">Outpatient clinics</span>
+                                <span class="tag">Imaging</span>
+                                <span class="tag">Family medicine</span>
+                                <span class="tag">Specialist review</span>
+                            </div>
+                        </article>
+
+                        <article class="facility-card" data-reveal>
+                            <div class="facility-head">
+                                <div>
+                                    <span class="facility-type">Oncology centre</span>
+                                    <strong>Butaro Cancer Centre of Excellence</strong>
+                                </div>
+                                <span class="availability">Burera</span>
+                            </div>
+                            <p>A key cancer care destination for oncology referrals, diagnostic coordination, and long-term treatment follow-up.</p>
+                            <dl class="facility-meta">
+                                <div><dt>Wait window</dt><dd>Referral-led oncology intake</dd></div>
+                                <div><dt>Insurance</dt><dd>Referral and program-dependent coverage</dd></div>
+                            </dl>
+                            <div class="tag-list">
+                                <span class="tag">Oncology</span>
+                                <span class="tag">Cancer follow-up</span>
+                                <span class="tag">Referral coordination</span>
+                            </div>
+                        </article>
+
+                        <article class="facility-card" data-reveal>
+                            <div class="facility-head">
+                                <div>
+                                    <span class="facility-type">District hospital</span>
+                                    <strong>Kabgayi Hospital</strong>
+                                </div>
+                                <span class="availability">Muhanga</span>
+                            </div>
+                            <p>Useful for maternal care, general medicine, pediatrics, and locally accessible follow-up treatment.</p>
+                            <dl class="facility-meta">
+                                <div><dt>Wait window</dt><dd>General visits within standard clinic flow</dd></div>
+                                <div><dt>Insurance</dt><dd>Community-based insurance, RAMA</dd></div>
+                            </dl>
+                            <div class="tag-list">
+                                <span class="tag">Maternal health</span>
+                                <span class="tag">General medicine</span>
+                                <span class="tag">Pediatrics</span>
+                            </div>
+                        </article>
+
+                        <article class="facility-card" data-reveal>
+                            <div class="facility-head">
+                                <div>
+                                    <span class="facility-type">University teaching hospital</span>
+                                    <strong>CHUB</strong>
+                                </div>
+                                <span class="availability">Huye</span>
+                            </div>
+                            <p>Major southern referral option with teaching-hospital depth across surgery, pediatrics, and internal medicine.</p>
+                            <dl class="facility-meta">
+                                <div><dt>Wait window</dt><dd>Referral and specialist review pathway</dd></div>
+                                <div><dt>Insurance</dt><dd>RAMA, RSSB, selected private cover</dd></div>
+                            </dl>
+                            <div class="tag-list">
+                                <span class="tag">Teaching referral</span>
+                                <span class="tag">Surgery</span>
+                                <span class="tag">Pediatrics</span>
+                                <span class="tag">Internal medicine</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ── Journey ── -->
+            <section class="section" id="journey">
+                <div class="container journey">
+                    <div class="journey-side" data-reveal>
+                        <span class="label" style="color:var(--accent-soft)">Patient journey</span>
+                        <h2>From uncertainty to an actionable care decision.</h2>
+                        <p>
+                            The frontend now supports a complete public discovery arc: explore the landing page, compare care tracks,
+                            review facilities, and move toward a clear call, visit, or referral conversation.
+                        </p>
+                        <ul>
+                            <li>Component-based sections keep the design system consistent across every page section</li>
+                            <li>Facility and service data can later move from config into Eloquent models without view rewrites</li>
+                            <li>The website foundation is already structured for future booking, inquiry, and referral features</li>
+                        </ul>
+                    </div>
+
+                    <div class="journey-steps">
+                        <article class="journey-step" data-reveal>
+                            <div class="journey-number">1</div>
+                            <div>
+                                <strong>Signal the need</strong>
+                                <p>Patients start with symptoms, service goals, or an existing referral and immediately enter the right care lane.</p>
+                            </div>
+                        </article>
+                        <article class="journey-step" data-reveal>
+                            <div class="journey-number">2</div>
+                            <div>
+                                <strong>Compare real options</strong>
+                                <p>The frontend surfaces facilities, readiness notes, and expected next steps instead of leaving the patient to guess.</p>
+                            </div>
+                        </article>
+                        <article class="journey-step" data-reveal>
+                            <div class="journey-number">3</div>
+                            <div>
+                                <strong>Confirm the action</strong>
+                                <p>Each flow ends in a practical next move: visit, appointment, document prep, or escalation.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ── Trust / Testimonials ── -->
+            <section class="section" id="trust">
+                <div class="container">
+                    <div class="section-heading">
+                        <div class="section-copy" data-reveal>
+                            <span class="label">Why it works</span>
+                            <h2>A calmer visual language for a more functional healthcare frontend.</h2>
+                            <p>The redesign keeps the editorial tone, but now it is backed by real Laravel state, real structured data, and reusable view pieces.</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonials-layout">
+                        <div class="testimonial-stack">
+                            <article class="testimonial" data-reveal>
+                                <span class="quote-mark">&ldquo;</span>
+                                <strong>Designed for trust</strong>
+                                <p>The landing page now behaves like the front door to an application, not an isolated marketing mockup.</p>
+                            </article>
+                            <article class="testimonial" data-reveal>
+                                <span class="quote-mark">&ldquo;</span>
+                                <strong>Built for continuity</strong>
+                                <p>Visitors can move from discovery into deeper care exploration without a visual or content disconnect.</p>
+                            </article>
+                        </div>
+
+                        <div class="metrics-grid">
+                            <article class="metric-card" data-reveal>
+                                <div class="metric-icon">A</div>
+                                <strong>Structured as components</strong>
+                                <p>The landing page sections are now built from reusable Blade components, not repeated markup blocks.</p>
+                            </article>
+                            <article class="metric-card" data-reveal>
+                                <div class="metric-icon">B</div>
+                                <strong>Controller-driven content</strong>
+                                <p>Facilities, services, and journey steps are rendered from Laravel data instead of hardcoded HTML.</p>
+                            </article>
+                            <article class="metric-card" data-reveal>
+                                <div class="metric-icon">C</div>
+                                <strong>Flow-ready foundation</strong>
+                                <p>The design system is ready for future booking, inquiry, and referral workflows without a visual reset.</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ── Support ── -->
+            <section class="section">
+                <div class="container support-grid">
+                    <article class="support-card" data-reveal>
+                        <div class="support-icon">+</div>
+                        <strong>Responsive patient browsing</strong>
+                        <p>The facility and service cards collapse cleanly for mobile-first healthcare usage.</p>
+                    </article>
+                    <article class="support-card" data-reveal>
+                        <div class="support-icon">+</div>
+                        <strong>Public website flow</strong>
+                        <p>Visitors can explore care options directly without authentication or gated content.</p>
+                    </article>
+                    <article class="support-card" data-reveal>
+                        <div class="support-icon">+</div>
+                        <strong>Ready for real backend data</strong>
+                        <p>The config dataset can later move into models, migrations, or APIs without rewriting the views.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- ── CTA ── -->
+            <section class="cta" id="contact">
+                <div class="container">
+                    <div class="cta-panel" data-reveal>
+                        <div class="cta-copy">
+                            <span class="label" style="color:var(--accent-soft)">Next step</span>
+                            <h2>Turn browsing into a confident next healthcare decision.</h2>
+                            <p>
+                                Reach out to MediGuide for referrals, care guidance, or service discovery support,
+                                and use this Laravel frontend as the foundation for richer public healthcare journeys.
+                            </p>
+                        </div>
+
+                        <div class="cta-actions">
+                            <a class="button" href="contact.html">Request guidance</a>
+                            <a class="button-secondary" href="mailto:hello@mediguide.rw">hello@mediguide.rw</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- ═══ FOOTER ═══ -->
+        <footer class="site-footer">
+            <div class="container footer-grid">
+                <article class="footer-card" data-reveal>
+                    <strong>MediGuide Rwanda</strong>
+                    <p>A Laravel healthcare-navigation website with reusable Blade components and dynamic facility and service datasets.</p>
+                    <p class="footer-note">Kigali, Rwanda</p>
+                </article>
+                <article class="footer-card" data-reveal>
+                    <strong>Explore</strong>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </article>
+                <article class="footer-card" data-reveal>
+                    <strong>Contact</strong>
+                    <ul>
+                        <li><a href="mailto:hello@mediguide.rw">hello@mediguide.rw</a></li>
+                        <li><a href="tel:+250700000000">+250 700 000 000</a></li>
+                        <li>KG 7 Ave, Kigali Innovation District</li>
+                    </ul>
+                </article>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

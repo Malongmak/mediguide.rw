@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 480" fill="none" aria-label="MediGuide Rwanda — Medical hero illustration" role="img">
+  <!-- Background circle glow -->
+  <circle cx="260" cy="240" r="230" fill="rgba(255,255,255,0.04)"/>
+  <circle cx="260" cy="240" r="190" fill="rgba(255,255,255,0.03)"/>
+
+  <!-- ── Hospital building ─────────────────────────── -->
+  <!-- Main building body -->
+  <rect x="120" y="198" width="280" height="190" rx="10" fill="#EBF4FF" stroke="#BFDBFE" stroke-width="2"/>
+  <!-- Building top -->
+  <rect x="140" y="178" width="240" height="30" rx="8" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1.5"/>
+  <!-- Entrance arch -->
+  <rect x="218" y="310" width="84" height="78" rx="42" fill="#BFDBFE" stroke="#93C5FD" stroke-width="1.5"/>
+  <!-- Entrance door -->
+  <rect x="232" y="330" width="56" height="58" rx="4" fill="#1d4ed8" opacity="0.18"/>
+
+  <!-- Cross on roof -->
+  <rect x="250" y="148" width="20" height="56" rx="6" fill="#1d4ed8"/>
+  <rect x="234" y="163" width="52" height="20" rx="6" fill="#1d4ed8"/>
+
+  <!-- Windows row 1 -->
+  <rect x="148" y="224" width="44" height="40" rx="6" fill="#BFDBFE" stroke="#93C5FD" stroke-width="1.5"/>
+  <rect x="208" y="224" width="44" height="40" rx="6" fill="#BFDBFE" stroke="#93C5FD" stroke-width="1.5"/>
+  <rect x="268" y="224" width="44" height="40" rx="6" fill="#BFDBFE" stroke="#93C5FD" stroke-width="1.5"/>
+  <rect x="328" y="224" width="44" height="40" rx="6" fill="#BFDBFE" stroke="#93C5FD" stroke-width="1.5"/>
+
+  <!-- Windows row 2 -->
+  <rect x="148" y="280" width="44" height="40" rx="6" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1.5"/>
+  <rect x="328" y="280" width="44" height="40" rx="6" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1.5"/>
+
+  <!-- Window cross dividers -->
+  <line x1="170" y1="224" x2="170" y2="264" stroke="#93C5FD" stroke-width="1"/>
+  <line x1="148" y1="244" x2="192" y2="244" stroke="#93C5FD" stroke-width="1"/>
+  <line x1="230" y1="224" x2="230" y2="264" stroke="#93C5FD" stroke-width="1"/>
+  <line x1="208" y1="244" x2="252" y2="244" stroke="#93C5FD" stroke-width="1"/>
+  <line x1="290" y1="224" x2="290" y2="264" stroke="#93C5FD" stroke-width="1"/>
+  <line x1="268" y1="244" x2="312" y2="244" stroke="#93C5FD" stroke-width="1"/>
+  <line x1="350" y1="224" x2="350" y2="264" stroke="#93C5FD" stroke-width="1"/>
+  <line x1="328" y1="244" x2="372" y2="244" stroke="#93C5FD" stroke-width="1"/>
+
+  <!-- Ground / road -->
+  <rect x="60" y="388" width="400" height="14" rx="7" fill="rgba(255,255,255,0.1)"/>
+  <rect x="200" y="392" width="40" height="5" rx="2" fill="rgba(255,255,255,0.35)"/>
+  <rect x="262" y="392" width="40" height="5" rx="2" fill="rgba(255,255,255,0.35)"/>
+
+  <!-- Trees -->
+  <rect x="78" y="350" width="10" height="38" rx="5" fill="rgba(255,255,255,0.25)"/>
+  <ellipse cx="83" cy="342" rx="20" ry="22" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+  <rect x="430" y="350" width="10" height="38" rx="5" fill="rgba(255,255,255,0.25)"/>
+  <ellipse cx="435" cy="342" rx="20" ry="22" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+
+  <!-- ── Doctor / nurse figure ──────────────────── -->
+  <!-- Body -->
+  <rect x="358" y="270" width="54" height="72" rx="16" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1.5"/>
+  <!-- Head -->
+  <circle cx="385" cy="252" r="22" fill="#FDE68A" stroke="#FCD34D" stroke-width="1.5"/>
+  <!-- Medical cap / hair hint -->
+  <rect x="363" y="236" width="44" height="12" rx="8" fill="white" opacity="0.7"/>
+  <!-- Stethoscope -->
+  <path d="M378 310 Q370 330 360 340" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <circle cx="358" cy="344" r="5" fill="#1d4ed8"/>
+  <!-- Clipboard -->
+  <rect x="392" y="282" width="32" height="42" rx="5" fill="white" stroke="#BFDBFE" stroke-width="1.5"/>
+  <rect x="398" y="275" width="20" height="8" rx="3" fill="#93C5FD"/>
+  <line x1="397" y1="296" x2="418" y2="296" stroke="#BFDBFE" stroke-width="1.5"/>
+  <line x1="397" y1="306" x2="418" y2="306" stroke="#BFDBFE" stroke-width="1.5"/>
+  <line x1="397" y1="316" x2="412" y2="316" stroke="#BFDBFE" stroke-width="1.5"/>
+  <!-- Doctor legs -->
+  <rect x="362" y="338" width="22" height="44" rx="10" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1.5"/>
+  <rect x="388" y="338" width="22" height="44" rx="10" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1.5"/>
+
+  <!-- ── Patient figure ─────────────────────────── -->
+  <!-- Wheelchair frame -->
+  <circle cx="112" cy="370" r="18" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="3"/>
+  <circle cx="112" cy="370" r="5" fill="rgba(255,255,255,0.4)"/>
+  <circle cx="150" cy="375" r="12" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="2.5"/>
+  <rect x="108" y="320" width="50" height="42" rx="8" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+  <rect x="154" y="340" width="8" height="36" rx="4" fill="rgba(255,255,255,0.3)"/>
+  <!-- Patient head -->
+  <circle cx="130" cy="302" r="18" fill="#FDE68A" stroke="#FCD34D" stroke-width="1.5"/>
+
+  <!-- ── Floating info cards ──────────────────── -->
+  <!-- Card 1: top-right -->
+  <g transform="translate(408,118)">
+    <rect width="102" height="60" rx="12" fill="white" opacity="0.95" filter="url(#shadow)"/>
+    <circle cx="20" cy="22" r="10" fill="#DBEAFE"/>
+    <!-- Heart icon -->
+    <path d="M15 22 Q16 18 20 18 Q24 18 25 22 Q24 26 20 30 Q16 26 15 22Z" fill="#1d4ed8" opacity="0.8"/>
+    <text x="34" y="20" font-family="Inter,system-ui,sans-serif" font-size="8" font-weight="700" fill="#1e3a8a">Heart Rate</text>
+    <text x="34" y="33" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="800" fill="#1d4ed8">72 bpm</text>
+    <text x="12" y="52" font-family="Inter,system-ui,sans-serif" font-size="8" fill="#64748b">Normal range</text>
+    <!-- ECG line -->
+    <polyline points="66,50 70,50 73,42 76,58 79,44 82,52 90,52" stroke="#22c55e" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Card 2: left side -->
+  <g transform="translate(14,170)">
+    <rect width="96" height="62" rx="12" fill="white" opacity="0.95"/>
+    <circle cx="20" cy="22" r="10" fill="#D1FAE5"/>
+    <!-- Check icon -->
+    <path d="M15 22 L19 26 L25 18" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="34" y="19" font-family="Inter,system-ui,sans-serif" font-size="7.5" font-weight="700" fill="#14532d">Patients</text>
+    <text x="34" y="31" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="800" fill="#16a34a">5,200+</text>
+    <text x="12" y="52" font-family="Inter,system-ui,sans-serif" font-size="7.5" fill="#64748b">Guided this year</text>
+  </g>
+
+  <!-- Card 3: bottom-right -->
+  <g transform="translate(420,320)">
+    <rect width="86" height="56" rx="12" fill="white" opacity="0.95"/>
+    <circle cx="18" cy="20" r="9" fill="#EDE9FE"/>
+    <!-- Star icon -->
+    <path d="M18 13 L19.8 18h5.2l-4.2 3 1.6 5-4.4-3.2-4.4 3.2 1.6-5-4.2-3h5.2z" fill="#7c3aed" opacity="0.8"/>
+    <text x="31" y="17" font-family="Inter,system-ui,sans-serif" font-size="7" font-weight="700" fill="#4c1d95">Free service</text>
+    <text x="31" y="29" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#7c3aed">100%</text>
+    <text x="10" y="48" font-family="Inter,system-ui,sans-serif" font-size="7" fill="#64748b">No fees, ever</text>
+  </g>
+
+  <!-- ── Decorative dots grid ───────────────── -->
+  <g fill="rgba(255,255,255,0.12)">
+    <circle cx="52" cy="112" r="3.5"/><circle cx="68" cy="112" r="3.5"/><circle cx="84" cy="112" r="3.5"/>
+    <circle cx="52" cy="128" r="3.5"/><circle cx="68" cy="128" r="3.5"/><circle cx="84" cy="128" r="3.5"/>
+    <circle cx="52" cy="144" r="3.5"/><circle cx="68" cy="144" r="3.5"/><circle cx="84" cy="144" r="3.5"/>
+  </g>
+  <g fill="rgba(255,255,255,0.1)">
+    <circle cx="430" cy="198" r="3"/><circle cx="446" cy="198" r="3"/><circle cx="462" cy="198" r="3"/><circle cx="478" cy="198" r="3"/>
+    <circle cx="430" cy="214" r="3"/><circle cx="446" cy="214" r="3"/><circle cx="462" cy="214" r="3"/><circle cx="478" cy="214" r="3"/>
+    <circle cx="430" cy="230" r="3"/><circle cx="446" cy="230" r="3"/><circle cx="462" cy="230" r="3"/><circle cx="478" cy="230" r="3"/>
+  </g>
+
+  <!-- Drop shadow filter -->
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="rgba(0,0,0,0.12)"/>
+    </filter>
+  </defs>
+</svg>

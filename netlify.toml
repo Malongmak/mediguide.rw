@@ -1,0 +1,30 @@
+[build]
+  command = "npm run build"
+  publish = "public"
+
+# Serve .html files at clean URLs (e.g. /about → /about.html)
+[[redirects]]
+  from = "/about"
+  to   = "/about.html"
+  status = 200
+
+[[redirects]]
+  from = "/services"
+  to   = "/services.html"
+  status = 200
+
+[[redirects]]
+  from = "/facilities"
+  to   = "/facilities.html"
+  status = 200
+
+[[redirects]]
+  from = "/contact"
+  to   = "/contact.html"
+  status = 200
+
+# Catch-all: unknown paths → 404 page
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 404
